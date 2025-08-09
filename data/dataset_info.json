@@ -714,5 +714,20 @@
       "prompt": "content"
     },
     "folder": "python"
+  },
+  "train_L1_L2_L3_L4_package_vlm_planning": {
+      "file_name": "train_L1_L2_L3_L4_package_vlm_planning.json",
+      "formatting": "sharegpt",
+      "columns": {
+          "messages": "messages",
+          "images": "images"
+      },
+      "tags": {
+          "role_tag": "role",
+          "content_tag": "content",
+          "user_tag": "user",
+          "assistant_tag": "assistant",
+          "system_tag": "system"
+      }
   }
 }
