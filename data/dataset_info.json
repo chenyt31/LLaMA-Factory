@@ -729,5 +729,125 @@
           "assistant_tag": "assistant",
           "system_tag": "system"
       }
+  },
+  "Less_L1_Planning": {
+      "file_name": "Less_L1_Planning.json",
+      "formatting": "sharegpt",
+      "columns": {
+          "messages": "messages",
+          "images": "images"
+      },
+      "tags": {
+          "role_tag": "role",
+          "content_tag": "content",
+          "user_tag": "user",
+          "assistant_tag": "assistant",
+          "system_tag": "system"
+      }
+  },
+  "Less_L2_Planning": {
+      "file_name": "Less_L2_Planning.json",
+      "formatting": "sharegpt",
+      "columns": {
+          "messages": "messages",
+          "images": "images"
+      },
+      "tags": {
+          "role_tag": "role",
+          "content_tag": "content",
+          "user_tag": "user",
+          "assistant_tag": "assistant",
+          "system_tag": "system"
+      }
+  },
+  "Less_L3_Planning": {
+      "file_name": "Less_L3_Planning.json",
+      "formatting": "sharegpt",
+      "columns": {
+          "messages": "messages",
+          "images": "images"
+      },
+      "tags": {
+          "role_tag": "role",
+          "content_tag": "content",
+          "user_tag": "user",
+          "assistant_tag": "assistant",
+          "system_tag": "system"
+      }
+  },
+  "Less_L4_Planning": {
+    "file_name": "Less_L4_Planning.json",
+    "formatting": "sharegpt",
+    "columns": {
+        "messages": "messages",
+        "images": "images"
+    },
+    "tags": {
+        "role_tag": "role",
+        "content_tag": "content",
+        "user_tag": "user",
+        "assistant_tag": "assistant",
+        "system_tag": "system"
+    }
+  },
+  "Less_L1_Understanding": {
+    "file_name": "Less_L1_Understanding.json",
+    "formatting": "sharegpt",
+    "columns": {
+        "messages": "messages",
+        "images": "images"
+    },
+    "tags": {
+        "role_tag": "role",
+        "content_tag": "content",
+        "user_tag": "user",
+        "assistant_tag": "assistant",
+        "system_tag": "system"
+    }
+  },
+  "Less_L2_Understanding": {
+    "file_name": "Less_L2_Understanding.json",
+    "formatting": "sharegpt",
+    "columns": {
+        "messages": "messages",
+        "images": "images"
+    },
+    "tags": {
+        "role_tag": "role",
+        "content_tag": "content",
+        "user_tag": "user",
+        "assistant_tag": "assistant",
+        "system_tag": "system"
+    }
+  },
+  "Less_L3_Understanding": {
+    "file_name": "Less_L3_Understanding.json",
+    "formatting": "sharegpt",
+    "columns": {
+        "messages": "messages",
+        "images": "images"
+    },
+    "tags": {
+        "role_tag": "role",
+        "content_tag": "content",
+        "user_tag": "user",
+        "assistant_tag": "assistant",
+        "system_tag": "system"
+    }
+  },
+  "Less_L4_Understanding": {
+    "file_name": "Less_L4_Understanding.json",
+    "formatting": "sharegpt",
+    "columns": {
+        "messages": "messages",
+        "images": "images"
+    },
+    "tags": {
+        "role_tag": "role",
+        "content_tag": "content",
+        "user_tag": "user",
+        "assistant_tag": "assistant",
+        "system_tag": "system"
+    }
   }
 }
